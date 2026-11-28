@@ -2,8 +2,8 @@ import 'dart:convert';
 import 'package:http/http.dart' as http;
 
 Future<bool> checkUrlSafety(String url) async {
-  const apiKey = 'AIzaSyDNc4dV2hcxkpFGmCn1jmIhfq0UaSNpjRw';
-  const clientId = '208397729537-qruu6dk9l8gdrqdp1fu1apa2a437rilo.apps.googleusercontent.com';
+  const apiKey = '';
+  const clientId = 'm';
 
   final response = await http.post(
     Uri.parse(
